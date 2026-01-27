@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const ReviewCard = ({ review }) => {
   const { user, photo, rating, review: comment, date } = review;
 
@@ -6,7 +8,14 @@ const ReviewCard = ({ review }) => {
       
       {/* Header */}
       <div className="flex items-center gap-4 mb-3">
-        <img
+        {/* <img
+          src={photo}
+          alt={user}
+          className="w-12 h-12 rounded-full object-cover border border-white/20"
+        /> */}
+        <Image
+        width={56}
+        height={56}
           src={photo}
           alt={user}
           className="w-12 h-12 rounded-full object-cover border border-white/20"

@@ -1,14 +1,26 @@
 import Link from "next/link";
 import CartButton from "../buttons/CartButton";
+import style from"@/app/foods/foods.module.css"
+import Image from "next/image";
 
 const FoodCard = ({ food }) => {
   const { title, foodImg, price, category } = food;
 
   return (
-    <div className="bg-[#0f0f0f] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-500/40 transition shadow-lg group">
+    // <div className={`bg-[#0f0f0f] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-500/40 transition shadow-lg group ${style.bgred}`}>
+
+     <div className="bg-[#0f0f0f] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-500/40 transition shadow-lg group"> 
+
       {/* Image */}
       <div className="relative h-52 w-full overflow-hidden">
-        <img
+        {/* <img
+          src={foodImg}
+          alt={title}
+          className="object-cover group-hover:scale-105 transition duration-300"
+        /> */}
+        <Image
+        width={300}
+        height={150}
           src={foodImg}
           alt={title}
           className="object-cover group-hover:scale-105 transition duration-300"
